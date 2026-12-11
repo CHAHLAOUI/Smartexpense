@@ -1,0 +1,44 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+coverage/
+frontend/.idea/
+frontend/*.iml
+frontend/.pub-cache/
+frontend/.dart_tool/
+frontend/android/local.properties
+frontend/android/.kotlin/
+frontend/ios/Flutter/Generated.xcconfig
+frontend/ios/Flutter/flutter_export_environment.sh
+frontend/ios/ServiceDefinitions.json
+frontend/ios/Runner/GoogleService-Info.plist
+frontend/android/app/google-services.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.db
+.pytest_cache/
+.venv/
+venv/
+.packages/
+
+# IDE / OS / generated
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+hs_err_pid*.log
+*.hprof
+backend/.pip-cache/
